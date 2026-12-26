@@ -1,0 +1,207 @@
+@import '@fontsource-variable/inter';
+
+:root {
+    font: 14px/1.5 'Inter Variable', sans-serif;
+    color: #141d33;
+    background: #f6f8fc;
+    --blue: #305bfa;
+    --muted: #68748a;
+    --stroke: #e1e6ef;
+    --gap: 20px;
+    -webkit-font-smoothing: antialiased;
+}
+* { box-sizing: border-box }
+body, h1, h2, p, form { margin: 0 }
+a { color: inherit; text-decoration: none }
+button, input, select { font: inherit; color: inherit }
+button, summary, select, [type=checkbox], [type=color] { cursor: pointer }
+button { border: none; background: none; padding: 0 }
+svg.lucide { width: 18px; height: 18px; stroke-width: 1.85; flex-shrink: 0 }
+h1, h2, .value, .logo { line-height: 1.22; letter-spacing: -.04em; font-weight: 670 }
+h1 { font-size: 30px }
+h2 { font-size: 18px; letter-spacing: -.025em; font-weight: 630 }
+p, small { color: var(--muted) }
+small { font-size: 13px }
+strong { color: #192238; font-weight: 610 }
+:focus-visible { outline: 3px solid #98baff; outline-offset: 2px }
+.btn, .icon-button, .actions, .link, .controls, .logo, .bar, nav, nav a, summary,
+.panel-title, .heading, .trend, .metric-label, .legend, .brand, .notice, .pager,
+.subtotal, .filters, .check { display: flex; align-items: center; gap: 10px }
+.wrap { width: min(1240px,92%); margin-inline: auto }
+header { background: white; border-bottom: 1px solid var(--stroke) }
+.bar { min-height: 74px; justify-content: space-between }
+.logo { font-size: 26px; font-weight: 740; gap: 6px; letter-spacing: -.055em }
+.logo img { width: 37px; height: auto }
+nav { gap: 5px }
+nav a { font-weight: 520; color: #596579; padding: 11px 17px; border-radius: 9px; gap: 9px }
+nav a[aria-current], nav a:hover { color: #2853eb; background: #edf2ff }
+nav a[aria-current] { font-weight: 620 }
+.account { position: relative; z-index: 3 }
+summary { list-style: none; font-weight: 560; font-size: 13px }
+summary::-webkit-details-marker { display:none }
+summary svg.lucide { width: 15px; color: var(--muted) }
+.avatar, .badge { display: inline-grid; place-items: center; flex-shrink: 0 }
+.avatar { background: #e1e8ff; color: #2d52cd; font-weight: 650; width: 36px; height: 36px; border-radius: 50% }
+.account form { position: absolute; top: 48px; right: 0; padding: 18px; display: grid; gap: 14px; box-shadow: 0 12px 40px #1524521a }
+.content { padding-block: 34px 50px; display: grid; grid-template-columns: minmax(0,1fr); gap: var(--gap) }
+.heading, .panel-title, .trend, .pager, .subtotal { justify-content: space-between }
+.heading { margin-bottom: 5px; flex-wrap: wrap; gap: 18px }
+.heading p { margin-top: 6px }
+.btn, .icon-button { justify-content: center; border-radius: 9px; white-space: nowrap; transition: .15s }
+.btn { background: white; border: 1px solid #dbe1eb; box-shadow: 0 1px 2px #121f3c0a; font-weight: 570; padding: 0 16px; height: 42px; gap: 8px; color: #303b52; font-size: 13px }
+.btn:hover, .icon-button:hover { background: #f3f6fc; color: var(--blue) }
+.primary { color: white; border-color: #2d52e8; background: var(--blue); box-shadow: inset 0 1px 1px #ffffff38,0 2px 4px #305bfa1a }
+.primary:hover { color: white; background: #2148df }
+.danger, .danger:hover { background: #ca324d; color: white }
+.icon-button { width: 32px; height: 32px; color: #66748c; border-radius: 7px }
+.link, .empty a { color: var(--blue); font-size: 13px; font-weight: 560; gap: 6px }
+.link:hover, td a:hover { text-decoration: underline }
+.link svg.lucide { width: 15px }
+.panel { background: white; border: 1px solid var(--stroke); border-radius: 15px; box-shadow: 0 2px 3px #20336004,0 1px 2px #20336004; min-width: 0 }
+.padded, .filters { padding: 23px 25px }
+.metrics, .reports, .graph-grid, .pair { display: grid; gap: var(--gap) }
+.metrics { grid-template-columns: repeat(4,minmax(0,1fr)) }
+.metric { padding: 19px 21px 16px; display: grid; grid-template-columns: minmax(0,1fr); gap: 10px }
+.metric-label { color: #58647a; font-size: 14px; font-weight: 530 }
+.badge { width: 32px; height: 32px; background: color-mix(in srgb,var(--accent) 10%,white); color: var(--accent); border-radius: 9px; font-weight: 700 }
+.value { font-size: clamp(23px,2.2vw,32px); overflow-wrap: anywhere; font-weight: 650 }
+.trend { height: 31px }
+.change { display: inline-flex; gap: 5px; align-items: center; background: #e7f9f1; color: #04875e; border-radius: 6px; padding: 3px 7px; font-size: 12px; font-weight: 620; white-space: nowrap }
+.change svg.lucide { width: 14px; stroke-width: 2.2 }
+.negative { background: #fff0ef; color: #cf3e4b }
+.spark { width: min(44%,108px); height: 40px; overflow: visible; margin-top: -8px }
+.reports { grid-template-columns: minmax(0,1.95fr) minmax(320px,1fr) }
+.revenue .icon-button { border: 1px solid var(--stroke); width: 30px; height: 30px }
+.legend { margin: 9px 0 16px; gap: 20px; color: var(--muted); font-size: 12px }
+.legend span { display: flex; gap: 7px; align-items: center }
+.legend span:before { content: ""; border-top: 3px solid var(--blue); width: 16px }
+.legend span + span:before { border-top: 2px dashed #a9b7ce }
+.plot { position: relative; height: 239px; margin: 0 -6px -6px }
+.leaders { display: flex; flex-direction: column }
+.ranking { flex: 1; display: grid; align-content: space-evenly; gap: 18px; margin-top: 20px }
+.rank { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 5px; font-size: 13px }
+.brand { font-weight: 570; color: #263048; overflow-wrap: anywhere }
+.rank .brand { position: relative; padding-left: 44px; min-height: 22px }
+.rank .badge { position: absolute; left: 0; top: 0; font-size: 15px }
+.track { margin-left: 44px; height: 6px; border-radius: 6px; background: #eef1f7; grid-column: 1/-1 }
+.track span { display: block; height: 100%; border-radius: inherit }
+.rank:hover .brand { color: var(--blue) }
+.scroll { overflow-x: auto; border-radius: inherit }
+table { width: 100%; text-align: left; border-collapse: collapse; font-size: 13px; color: #59657b }
+td, th { padding: 13px 24px; border-block-start: 1px solid #edf0f5; white-space: nowrap }
+td:nth-child(2), td:first-child { white-space: normal; overflow-wrap: anywhere; max-width: 300px; min-width: 145px }
+th { font-weight: 540; background: #f8f9fc; padding-block: 12px; font-size: 12px; color: #657086 }
+td:last-child, th:last-child { text-align: right }
+tbody tr:hover { background: #fafbff }
+.controls { justify-content: flex-end; gap: 2px }
+.controls svg.lucide { width: 16px }
+.controls button:hover { background: #fff0ef; color: #cf3e4b }
+td.empty { text-align: center; padding: 50px 16px }
+.pager { padding: 18px 24px; border-top: 1px solid var(--stroke) }
+.pager .btn { height: 34px; padding-inline: 12px }
+.stack { display: grid; gap: 21px }
+.editor { margin: 10px auto; width: min(100%,540px); padding: 32px }
+.editor .actions, dialog .actions { justify-content: end; margin-top: 6px }
+label { font-size: 13px; font-weight: 570; display: block; min-width: 0 }
+input, select { font-size: 14px; display: block; width: 100%; padding: 0 13px; border: 1px solid #d9e0ea; border-radius: 9px; height: 42px; background: white; font-weight: 420; min-width: 0; box-shadow: 0 1px 2px #20336006 }
+label input, label select, label + .input-icon { margin-top: 7px }
+input:focus, select:focus { outline: none; border-color: #5679ff; box-shadow: 0 0 0 3px #305bfa19 }
+input::placeholder { color: #929bae }
+input[type=color] { padding: 5px; width: 90px }
+input[type=checkbox] { width: 16px; height: 16px; margin: 0; accent-color: var(--blue) }
+.check { font-weight: 470; color: #47526a; gap: 8px; cursor: pointer }
+.input-icon, .date-picker { position: relative; display: block }
+.input-icon > svg, .date-picker svg { position: absolute; top: 50%; transform: translateY(-50%); left: 14px; color: #8190a6; pointer-events: none }
+.input-icon input, .date-picker select { padding-left: 41px }
+.date-picker select { font-size: 13px; font-weight: 540; padding-right: 10px; width: 172px; color: #303b52 }
+.date-picker svg { color: #53617a }
+.input-icon button { position: absolute; right: 8px; top: 50%; transform: translateY(-50%) }
+.filters select { width: min(100%,210px) }
+.filters .input-icon { width: min(100%,340px) }
+.subtotal { background: #f4f7fd; border-radius: 9px; padding: 16px; font-weight: 550 }
+output { font-size: 20px; font-weight: 640 }
+dialog { color: inherit; width: min(92%,400px); padding: 26px; overflow-wrap: anywhere }
+dialog::backdrop { background: #0e1b3960 }
+.notice { background: #e2f8ec; padding: 14px 18px; color: #047555; border-radius: 10px }
+.error { background: #fff1f0; color: #b02839; border-radius: 9px; padding: 12px 15px; font-size: 13px }
+.pair { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px }
+.graph-grid { grid-template-columns: 380px minmax(0,1fr); align-items: start }
+.graph-grid input[type=date] { padding-inline: 8px; font-size: 13px }
+.center { justify-self: center }
+.graph-output h2 { overflow-wrap: anywhere }
+.graph-output .panel-title { flex-wrap: wrap }
+.graph-output h1 { margin: 16px 0 10px }
+.graph-output p { margin-top: 8px }
+.graph-output .plot { height: 355px; margin-top: 24px }
+
+.login { background: white; display: grid; grid-template-columns: 1fr 1fr; min-height: 100svh; padding: 18px }
+.login-side { display: flex; flex-direction: column; padding: 24px 4vw 16px; gap: 44px }
+.login-inner { margin: auto; width: min(100%,390px); padding-bottom: 24px }
+.login h1 { font-size: 36px; letter-spacing: -.05em; font-weight: 700 }
+.login-inner > p { margin: 8px 0 32px; font-size: 15px }
+.login input:not([type=checkbox]), .login .btn { height: 48px; font-size: 14px }
+.login input[type=password], #password { padding-right: 46px }
+.login .btn { width: 100%; font-weight: 600 }
+.login .primary { margin-top: 2px }
+.login .demo { margin-top: 12px; color: #495672 }
+.login label { font-size: 14px }
+.login small { font-size: 12px }
+.login-art { background: #2147ed; min-height: 100%; position: relative; border-radius: 22px; overflow: hidden; color: white }
+.login-art > svg { position: absolute; width: 100%; height: 100% }
+.login-art > div { position: relative; padding: clamp(40px,5.2vw,94px) }
+.login-art h2 { font-size: clamp(46px,min(5.1vw,8vh),88px); font-weight: 640; letter-spacing: -.06em; line-height: 1.03 }
+.login-art p { color: #ecf3ff; margin-top: 22px; font-size: clamp(15px,1.28vw,21px); letter-spacing: -.01em }
+@media (max-width:1080px) {
+    :root { --gap: 15px }
+    .wrap { width: 94% }
+    .metric { padding: 16px }
+    nav a { padding: 10px 12px }
+    summary span:nth-child(2) { display: none }
+    .padded { padding: 20px }
+    .graph-grid { grid-template-columns: 350px minmax(0,1fr) }
+}
+@media (max-width:880px) {
+    .metrics { grid-template-columns: repeat(2,minmax(0,1fr)) }
+    .reports, .graph-grid { grid-template-columns: minmax(0,1fr) }
+    .ranking { gap: 22px }
+    .bar { flex-wrap: wrap; padding-block: 12px }
+    nav { order: 3; width: 100%; justify-content: space-between }
+    nav a { justify-content: center; flex: auto; font-size: 13px; padding: 10px 6px }
+    summary span:nth-child(2) { display: inline }
+    .login { grid-template-columns: 1fr }
+    .login-art { display: none }
+    .login-side { padding: 18px 4vw 10px }
+    .content { padding-top: 25px }
+    .filters { flex-wrap: wrap; padding: 18px }
+}
+@media (max-width:600px) {
+    :root { --gap: 12px }
+    .wrap { width: 92% }
+    .logo { font-size: 23px }
+    .logo img { width: 32px }
+    .content { padding-top: 20px }
+    .heading { margin-bottom: 8px; gap: 14px }
+    .heading p { font-size: 13px }
+    h1 { font-size: 26px }
+    .heading .actions { justify-content: space-between; width: 100% }
+    .heading .actions:empty { display: none }
+    nav a { flex-direction: column; font-size: 11px; padding: 8px 3px; gap: 4px }
+    .btn { padding: 0 13px }
+    .metric { gap: 9px; padding: 13px 12px 11px }
+    .badge { width: 28px; height: 28px }
+    .metric-label { font-size: 12px; gap: 6px }
+    .value { font-size: clamp(17px,5.1vw,23px) }
+    .spark { max-width: 42%; margin-top: 0 }
+    .change { font-size: 10px; padding: 1px 4px }
+    .trend { height: 24px; gap: 4px; overflow: hidden }
+    .padded, .editor { padding: 17px }
+    .legend { gap: 12px; font-size: 11px }
+    .graph-output .plot { height: 265px }
+    .login-side { padding: 12px 6px }
+    .login-inner { padding-bottom: 0 }
+    .login h1 { font-size: 31px }
+    .filters select { flex: 1; width: auto; max-width: 60% }
+    input, select { font-size: 16px }
+    .pair { gap: 9px }
+    .graph-grid input[type=date] { font-size: 12px; padding-inline: 4px }
+}
